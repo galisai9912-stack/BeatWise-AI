@@ -2,6 +2,14 @@
 
 **Patient-Independent ECG Arrhythmia Classification and Clinical Attention Support**
 
+## 🚀 Live Demo
+
+Try BeatWise AI here:
+
+👉 https://beatwise-ai.streamlit.app
+
+**Note:** This is a research prototype and is not intended for clinical diagnosis.
+
 ## Abstract
 
 BeatWise AI is a reproducible research pipeline and dashboard for classifying annotated ECG heartbeat segments into four AAMI-inspired categories: N (normal and bundle-branch), S (supraventricular ectopic), V (ventricular ectopic), and F (fusion). It trains on MIT-BIH DS1 and reserves DS2 for patient-independent evaluation. The project includes WFDB data access, filtering, annotation mapping, morphology/RR feature extraction, grouped training-only tuning, saved metrics, tests, and an interactive Streamlit interface.
