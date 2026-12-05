@@ -171,3 +171,32 @@ Students and researchers may benefit from inspecting the end-to-end workflow and
 ## Hackathon demo
 
 See [HACKATHON_SUBMISSION.md](./HACKATHON_SUBMISSION.md) for a submission summary and a timed 2–3 minute demo script. The first minute opens the live dashboard, loads a MIT-BIH recording, and shows its waveform plus candidate beat classifications.
+
+## 📊 Model Evaluation
+
+The model was evaluated using the MIT-BIH Arrhythmia Database with a patient-independent evaluation strategy.
+
+- **Training and tuning:** DS1
+- **Testing:** Held-out DS2
+- **Evaluated beats:** 47,550
+- **Model:** Class-weighted Random Forest
+
+### Performance Results
+
+| Metric | Random Forest | Majority Baseline |
+|---|---:|---:|
+| Accuracy | 94.36% | 88.71% |
+| Macro F1-score | 47.54% | 23.50% |
+
+### Important Findings
+
+- The proposed model outperformed the majority baseline in accuracy and macro F1-score.
+- Performance across minority arrhythmia classes remains limited.
+- S-class recall: 0.17%
+- F-class recall: 0%
+
+### Limitations
+
+The model has limited sensitivity for certain minority heartbeat classes. High overall accuracy does not indicate reliable detection of every arrhythmia class.
+
+BeatWise AI is an experimental research prototype intended for educational and research support only. It is not validated for clinical diagnosis or medical decision-making.
