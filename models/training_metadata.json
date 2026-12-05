@@ -1,0 +1,311 @@
+{
+  "seed": 42,
+  "training_records": [
+    "101",
+    "106",
+    "108",
+    "109",
+    "112",
+    "114",
+    "115",
+    "116",
+    "118",
+    "119",
+    "122",
+    "124",
+    "201",
+    "203",
+    "205",
+    "207",
+    "208",
+    "209",
+    "215",
+    "220",
+    "223",
+    "230"
+  ],
+  "held_out_records": "DS2 (evaluation only; not accessed during training)",
+  "n_training_beats": 50994,
+  "class_distribution_after_processing": {
+    "N": 45848,
+    "S": 944,
+    "V": 3788,
+    "F": 414
+  },
+  "class_distribution_before_edge_exclusion": {
+    "N": 45866,
+    "S": 944,
+    "V": 3788,
+    "F": 415
+  },
+  "class_distribution_after_edge_exclusion": {
+    "N": 45848,
+    "S": 944,
+    "V": 3788,
+    "F": 414
+  },
+  "channel_choices": {
+    "101": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "106": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "108": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "109": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "112": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "114": {
+      "channel_index": 1,
+      "channel_name": "MLII"
+    },
+    "115": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "116": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "118": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "119": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "122": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "124": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "201": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "203": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "205": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "207": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "208": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "209": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "215": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "220": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "223": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "230": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    }
+  },
+  "best_parameters": {
+    "classifier__n_estimators": 150,
+    "classifier__min_samples_leaf": 1,
+    "classifier__max_features": "sqrt",
+    "classifier__max_depth": null
+  },
+  "best_grouped_cv_macro_f1": 0.42550104474406386,
+  "cv_group_count": 22,
+  "patient_grouping": "Established DS1/DS2 inter-patient split; records 201/202 are one subject and 202 is excluded.",
+  "cv": {
+    "strategy": "GroupKFold",
+    "n_splits": 3,
+    "group_unit": "record/patient"
+  },
+  "estimator": "RandomForestClassifier",
+  "class_weight": "balanced_subsample",
+  "feature_names": [
+    "morphology_000",
+    "morphology_001",
+    "morphology_002",
+    "morphology_003",
+    "morphology_004",
+    "morphology_005",
+    "morphology_006",
+    "morphology_007",
+    "morphology_008",
+    "morphology_009",
+    "morphology_010",
+    "morphology_011",
+    "morphology_012",
+    "morphology_013",
+    "morphology_014",
+    "morphology_015",
+    "morphology_016",
+    "morphology_017",
+    "morphology_018",
+    "morphology_019",
+    "morphology_020",
+    "morphology_021",
+    "morphology_022",
+    "morphology_023",
+    "morphology_024",
+    "morphology_025",
+    "morphology_026",
+    "morphology_027",
+    "morphology_028",
+    "morphology_029",
+    "morphology_030",
+    "morphology_031",
+    "morphology_032",
+    "morphology_033",
+    "morphology_034",
+    "morphology_035",
+    "morphology_036",
+    "morphology_037",
+    "morphology_038",
+    "morphology_039",
+    "morphology_040",
+    "morphology_041",
+    "morphology_042",
+    "morphology_043",
+    "morphology_044",
+    "morphology_045",
+    "morphology_046",
+    "morphology_047",
+    "morphology_048",
+    "morphology_049",
+    "morphology_050",
+    "morphology_051",
+    "morphology_052",
+    "morphology_053",
+    "morphology_054",
+    "morphology_055",
+    "morphology_056",
+    "morphology_057",
+    "morphology_058",
+    "morphology_059",
+    "morphology_060",
+    "morphology_061",
+    "morphology_062",
+    "morphology_063",
+    "morphology_064",
+    "morphology_065",
+    "morphology_066",
+    "morphology_067",
+    "morphology_068",
+    "morphology_069",
+    "morphology_070",
+    "morphology_071",
+    "morphology_072",
+    "morphology_073",
+    "morphology_074",
+    "morphology_075",
+    "morphology_076",
+    "morphology_077",
+    "morphology_078",
+    "morphology_079",
+    "morphology_080",
+    "morphology_081",
+    "morphology_082",
+    "morphology_083",
+    "morphology_084",
+    "morphology_085",
+    "morphology_086",
+    "morphology_087",
+    "morphology_088",
+    "morphology_089",
+    "morphology_090",
+    "morphology_091",
+    "morphology_092",
+    "morphology_093",
+    "morphology_094",
+    "morphology_095",
+    "morphology_096",
+    "morphology_097",
+    "morphology_098",
+    "morphology_099",
+    "morphology_100",
+    "morphology_101",
+    "morphology_102",
+    "morphology_103",
+    "morphology_104",
+    "morphology_105",
+    "morphology_106",
+    "morphology_107",
+    "morphology_108",
+    "morphology_109",
+    "morphology_110",
+    "morphology_111",
+    "morphology_112",
+    "morphology_113",
+    "morphology_114",
+    "morphology_115",
+    "morphology_116",
+    "morphology_117",
+    "morphology_118",
+    "morphology_119",
+    "morphology_120",
+    "morphology_121",
+    "morphology_122",
+    "morphology_123",
+    "morphology_124",
+    "morphology_125",
+    "morphology_126",
+    "morphology_127",
+    "mean",
+    "standard_deviation",
+    "minimum",
+    "maximum",
+    "peak_to_peak",
+    "derivative_rms",
+    "previous_rr_seconds",
+    "following_rr_seconds",
+    "following_to_previous_rr_ratio"
+  ],
+  "annotation_mapping": {
+    "N": "N",
+    "L": "N",
+    "R": "N",
+    "e": "N",
+    "j": "N",
+    "A": "S",
+    "a": "S",
+    "J": "S",
+    "S": "S",
+    "V": "V",
+    "E": "V",
+    "F": "F"
+  },
+  "feature_notes": {
+    "previous_rr_seconds": "Uses the preceding annotated beat interval.",
+    "following_rr_seconds": "Uses the following annotated beat interval; offline benchmark feature, unavailable until the next beat is observed.",
+    "following_to_previous_rr_ratio": "Uses the following annotated beat interval; offline benchmark feature, not suitable for zero-latency prediction."
+  }
+}

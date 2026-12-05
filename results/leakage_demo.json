@@ -1,0 +1,204 @@
+{
+  "experiment": "Exploratory beat-wise versus patient-wise split demonstration",
+  "dataset": "DS1 only",
+  "seed": 42,
+  "unit_of_analysis": "annotated heartbeat",
+  "model_parameters": {
+    "n_estimators": 100,
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "max_features": "sqrt"
+  },
+  "beat_wise": {
+    "metrics": {
+      "accuracy": 0.9883321894303363,
+      "macro_precision": 0.9854707294365002,
+      "macro_recall": 0.8511049298738429,
+      "macro_f1": 0.9081792237562586,
+      "weighted_f1": 0.9876496954034256,
+      "per_class": {
+        "N": {
+          "precision": 0.9881427185512558,
+          "recall": 0.9996728462377318,
+          "f1": 0.9938743427115521,
+          "specificity": 0.8931000971817298,
+          "support": 9170,
+          "false_positives_per_100_beats": 1.0785371114815179
+        },
+        "S": {
+          "precision": 0.9923076923076923,
+          "recall": 0.6825396825396826,
+          "f1": 0.8087774294670846,
+          "specificity": 0.9999000999000999,
+          "support": 189,
+          "false_positives_per_100_beats": 0.009804882831650161
+        },
+        "V": {
+          "precision": 0.9917355371900827,
+          "recall": 0.9511228533685601,
+          "f1": 0.9710047201618341,
+          "specificity": 0.9993645414107181,
+          "support": 757,
+          "false_positives_per_100_beats": 0.05882929698990096
+        },
+        "F": {
+          "precision": 0.9696969696969697,
+          "recall": 0.7710843373493976,
+          "f1": 0.8590604026845637,
+          "specificity": 0.9998022933965994,
+          "support": 83,
+          "false_positives_per_100_beats": 0.019609765663300322
+        }
+      },
+      "confusion_matrix": [
+        [
+          9167,
+          1,
+          0,
+          2
+        ],
+        [
+          59,
+          129,
+          1,
+          0
+        ],
+        [
+          37,
+          0,
+          720,
+          0
+        ],
+        [
+          14,
+          0,
+          5,
+          64
+        ]
+      ],
+      "labels": [
+        "N",
+        "S",
+        "V",
+        "F"
+      ],
+      "n_beats": 10199,
+      "missing_classes_in_reference": []
+    },
+    "n_train_beats": 40795,
+    "n_test_beats": 10199,
+    "n_train_records": 22,
+    "n_test_records": 22,
+    "record_overlap": [
+      "101",
+      "106",
+      "108",
+      "109",
+      "112",
+      "114",
+      "115",
+      "116",
+      "118",
+      "119",
+      "122",
+      "124",
+      "201",
+      "203",
+      "205",
+      "207",
+      "208",
+      "209",
+      "215",
+      "220",
+      "223",
+      "230"
+    ],
+    "valid_patient_independent_estimate": false,
+    "warning": "Exploratory leakage demonstration only: beats from the same records can appear in both train and test sets. Not a clinical estimate."
+  },
+  "patient_wise": {
+    "metrics": {
+      "accuracy": 0.8053813289700936,
+      "macro_precision": 0.32711490041446306,
+      "macro_recall": 0.40810317878453195,
+      "macro_f1": 0.34291433709938474,
+      "weighted_f1": 0.8266199725329553,
+      "per_class": {
+        "N": {
+          "precision": 0.9626920263350403,
+          "recall": 0.8223286815246823,
+          "f1": 0.8869916872612896,
+          "specificity": 0.7812723373838456,
+          "support": 9602,
+          "false_positives_per_100_beats": 2.7815653122443416
+        },
+        "S": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "specificity": 1.0,
+          "support": 208,
+          "false_positives_per_100_beats": 0.0
+        },
+        "V": {
+          "precision": 0.34576757532281205,
+          "recall": 0.8100840336134454,
+          "f1": 0.48466566113624937,
+          "specificity": 0.8140862297421262,
+          "support": 1190,
+          "false_positives_per_100_beats": 16.580310880829018
+        },
+        "F": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "specificity": 0.999,
+          "support": 1,
+          "false_positives_per_100_beats": 0.09999090991728025
+        }
+      },
+      "confusion_matrix": [
+        [
+          7896,
+          0,
+          1695,
+          11
+        ],
+        [
+          79,
+          0,
+          129,
+          0
+        ],
+        [
+          226,
+          0,
+          964,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "N",
+        "S",
+        "V",
+        "F"
+      ],
+      "n_beats": 11001,
+      "missing_classes_in_reference": []
+    },
+    "n_train_beats": 39993,
+    "n_test_beats": 11001,
+    "n_train_records": 17,
+    "n_test_records": 5,
+    "record_overlap": [],
+    "valid_patient_independent_estimate": true,
+    "warning": "DS1 patient-group holdout for methodological comparison; primary reported test remains held-out DS2."
+  },
+  "interpretation": "Beat-wise performance is an exploratory leakage demonstration because records/patients overlap across partitions. It must not replace the primary held-out DS2 patient-independent evaluation."
+}

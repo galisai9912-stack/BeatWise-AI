@@ -1,0 +1,357 @@
+{
+  "evaluation_split": "DS2",
+  "records": [
+    "100",
+    "103",
+    "105",
+    "111",
+    "113",
+    "117",
+    "121",
+    "123",
+    "200",
+    "210",
+    "212",
+    "213",
+    "214",
+    "219",
+    "221",
+    "222",
+    "228",
+    "231",
+    "232",
+    "233",
+    "234"
+  ],
+  "proposed_model": {
+    "accuracy": 0.943596214511041,
+    "macro_precision": 0.6296995488630476,
+    "macro_recall": 0.4711635320764458,
+    "macro_f1": 0.47535909634970763,
+    "weighted_f1": 0.9225765960636532,
+    "per_class": {
+      "N": {
+        "precision": 0.9438754884786417,
+        "recall": 0.9963726884779517,
+        "f1": 0.9694138813922912,
+        "specificity": 0.5346368715083799,
+        "support": 42180,
+        "false_positives_per_100_beats": 5.255520504731861
+      },
+      "S": {
+        "precision": 0.6,
+        "recall": 0.0016835016835016834,
+        "f1": 0.003357582540570789,
+        "specificity": 0.9999563013459185,
+        "support": 1782,
+        "false_positives_per_100_beats": 0.004206098843322818
+      },
+      "V": {
+        "precision": 0.9749227069735487,
+        "recall": 0.8865979381443299,
+        "f1": 0.9286649214659686,
+        "specificity": 0.9983539651401384,
+        "support": 3201,
+        "false_positives_per_100_beats": 0.15352260778128288
+      },
+      "F": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 0.9977100693340119,
+        "support": 387,
+        "false_positives_per_100_beats": 0.22712933753943218
+      }
+    },
+    "confusion_matrix": [
+      [
+        42027,
+        0,
+        45,
+        108
+      ],
+      [
+        1777,
+        3,
+        2,
+        0
+      ],
+      [
+        361,
+        2,
+        2838,
+        0
+      ],
+      [
+        361,
+        0,
+        26,
+        0
+      ]
+    ],
+    "labels": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "n_beats": 47550,
+    "missing_classes_in_reference": []
+  },
+  "baseline": {
+    "accuracy": 0.8870662460567823,
+    "macro_precision": 0.22176656151419558,
+    "macro_recall": 0.25,
+    "macro_f1": 0.23503844867937146,
+    "weighted_f1": 0.833978697396079,
+    "per_class": {
+      "N": {
+        "precision": 0.8870662460567823,
+        "recall": 1.0,
+        "f1": 0.9401537947174858,
+        "specificity": 0.0,
+        "support": 42180,
+        "false_positives_per_100_beats": 11.293375394321767
+      },
+      "S": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "support": 1782,
+        "false_positives_per_100_beats": 0.0
+      },
+      "V": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "support": 3201,
+        "false_positives_per_100_beats": 0.0
+      },
+      "F": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "specificity": 1.0,
+        "support": 387,
+        "false_positives_per_100_beats": 0.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        42180,
+        0,
+        0,
+        0
+      ],
+      [
+        1782,
+        0,
+        0,
+        0
+      ],
+      [
+        3201,
+        0,
+        0,
+        0
+      ],
+      [
+        387,
+        0,
+        0,
+        0
+      ]
+    ],
+    "labels": [
+      "N",
+      "S",
+      "V",
+      "F"
+    ],
+    "n_beats": 47550,
+    "missing_classes_in_reference": []
+  },
+  "class_distribution_before_edge_exclusion": {
+    "N": 42198,
+    "S": 1782,
+    "V": 3202,
+    "F": 387
+  },
+  "class_distribution_after_edge_exclusion": {
+    "N": 42180,
+    "S": 1782,
+    "V": 3201,
+    "F": 387
+  },
+  "channel_choices": {
+    "100": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "103": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "105": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "111": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "113": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "117": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "121": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "123": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "200": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "210": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "212": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "213": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "214": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "219": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "221": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "222": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "228": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "231": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "232": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "233": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    },
+    "234": {
+      "channel_index": 0,
+      "channel_name": "MLII"
+    }
+  },
+  "unit_of_analysis": "annotated heartbeat",
+  "patient_grouped_confidence_intervals": {
+    "proposed_model": {
+      "available": true,
+      "method": "Percentile bootstrap resampling whole DS2 record/patient groups",
+      "unit": "record/patient group",
+      "n_groups": 21,
+      "n_resamples": 500,
+      "confidence_level": 0.95,
+      "seed": 42,
+      "intervals": {
+        "accuracy": [
+          0.8873949063139103,
+          0.9845446349602149
+        ],
+        "macro_f1": [
+          0.4534713102781484,
+          0.4934981271518306
+        ],
+        "weighted_f1": [
+          0.8405695726372985,
+          0.9829318344867992
+        ],
+        "N_f1": [
+          0.936282953788169,
+          0.9918450638908247
+        ],
+        "S_f1": [
+          0.0,
+          0.04801084990958396
+        ],
+        "V_f1": [
+          0.8374718762555243,
+          0.956499382337427
+        ],
+        "F_f1": [
+          0.0,
+          0.0
+        ]
+      },
+      "note": "The established DS1/DS2 split treats these records as patient-disjoint; 201/202 are a known same-subject pair."
+    },
+    "baseline": {
+      "available": true,
+      "method": "Percentile bootstrap resampling whole DS2 record/patient groups",
+      "unit": "record/patient group",
+      "n_groups": 21,
+      "n_resamples": 500,
+      "confidence_level": 0.95,
+      "seed": 42,
+      "intervals": {
+        "accuracy": [
+          0.8229919657579454,
+          0.9524201282006524
+        ],
+        "macro_f1": [
+          0.22572559898093575,
+          0.24390756752663353
+        ],
+        "weighted_f1": [
+          0.7430815355921478,
+          0.9292099862947706
+        ],
+        "N_f1": [
+          0.902902395923743,
+          0.9756302701065341
+        ],
+        "S_f1": [
+          0.0,
+          0.0
+        ],
+        "V_f1": [
+          0.0,
+          0.0
+        ],
+        "F_f1": [
+          0.0,
+          0.0
+        ]
+      },
+      "note": "The established DS1/DS2 split treats these records as patient-disjoint; 201/202 are a known same-subject pair."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+model,class,precision,recall,f1,specificity,support,false_positives_per_100_beats,score
+Majority-class DummyClassifier,N,0.8870662460567823,1.0,0.9401537947174858,0.0,42180,11.293375394321767,
+Majority-class DummyClassifier,S,0.0,0.0,0.0,1.0,1782,0.0,
+Majority-class DummyClassifier,V,0.0,0.0,0.0,1.0,3201,0.0,
+Majority-class DummyClassifier,F,0.0,0.0,0.0,1.0,387,0.0,
+Majority-class DummyClassifier,accuracy,,,,,47550,,0.8870662460567823
+Majority-class DummyClassifier,macro_precision,,,,,47550,,0.22176656151419558
+Majority-class DummyClassifier,macro_recall,,,,,47550,,0.25
+Majority-class DummyClassifier,macro_f1,,,,,47550,,0.23503844867937146
+Majority-class DummyClassifier,weighted_f1,,,,,47550,,0.833978697396079
+Tuned class-weighted Random Forest,N,0.9438754884786417,0.9963726884779517,0.9694138813922912,0.5346368715083799,42180,5.255520504731861,
+Tuned class-weighted Random Forest,S,0.6,0.0016835016835016834,0.003357582540570789,0.9999563013459185,1782,0.004206098843322818,
+Tuned class-weighted Random Forest,V,0.9749227069735487,0.8865979381443299,0.9286649214659686,0.9983539651401384,3201,0.15352260778128288,
+Tuned class-weighted Random Forest,F,0.0,0.0,0.0,0.9977100693340119,387,0.22712933753943218,
+Tuned class-weighted Random Forest,accuracy,,,,,47550,,0.943596214511041
+Tuned class-weighted Random Forest,macro_precision,,,,,47550,,0.6296995488630476
+Tuned class-weighted Random Forest,macro_recall,,,,,47550,,0.4711635320764458
+Tuned class-weighted Random Forest,macro_f1,,,,,47550,,0.47535909634970763
+Tuned class-weighted Random Forest,weighted_f1,,,,,47550,,0.9225765960636532
